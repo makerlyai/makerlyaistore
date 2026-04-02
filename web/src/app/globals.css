@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #09090b;
+    --foreground: #fafafa;
+    --border: #27272a;
+    --accent: #facc15;
+    --accent-hover: #eab308;
+    --muted: #18181b;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background-color: var(--background);
+  /* The "Engineering Cutting Mat" grid background */
+  background-image: linear-gradient(to right, #1f2937 1px, transparent 1px),
+    linear-gradient(to bottom, #1f2937 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-attachment: fixed;
+  font-family: var(--font-outfit), sans-serif;
+  min-height: 100vh;
+}
+
+/* Hard, sharp corners. No rounded borders. */
+@layer utilities {
+  .industrial-border {
+    border: 1px solid var(--border);
+    box-shadow: 4px 4px 0px 0px var(--border);
+    transition: all 0.2s ease;
+  }
+  
+  .industrial-border:hover {
+    box-shadow: 0px 0px 0px 0px var(--border);
+    transform: translate(4px, 4px);
+  }
+
+  /* Specific typography class for data/numbers */
+  .font-mono-data {
+    font-family: var(--font-space-mono), monospace;
+  }
+}
