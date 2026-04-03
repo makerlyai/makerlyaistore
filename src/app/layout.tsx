@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
 import { Outfit, Space_Mono } from "next/font/google";
+import GroqAssistant from "@/components/chat/GroqAssistant";
+import CartCounter from "@/components/ui/CartCounter";
+import CartDrawer from "@/components/ui/CartDrawer";
+import Script from "next/script";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -14,7 +18,7 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ustrobotix.store // Hardware Core",
+  title: "Makerly Store // Hardware Core",
   description: "Next-gen components for robotics.",
 };
 
@@ -32,7 +36,7 @@ export default function RootLayout({
         <header className="w-full border-b border-[#27272a] bg-[#09090b]/90 backdrop-blur-md z-50 sticky top-0 px-6 py-4 flex justify-between items-center">
           <div className="flex gap-4 items-center">
             <span className="font-mono-data text-[#facc15] font-bold text-xl uppercase tracking-widest">
-              USTR
+              MAKERLY
             </span>
             <div className="h-6 w-px bg-[#27272a]"></div>
             <nav className="flex gap-6">
@@ -42,15 +46,17 @@ export default function RootLayout({
             </nav>
           </div>
           <div className="flex items-center gap-4">
-            <button className="industrial-border bg-[#18181b] px-4 py-2 font-mono-data text-xs uppercase tracking-widest text-[#facc15]">
-              System Cart [0]
-            </button>
+            <CartCounter />
           </div>
         </header>
         
         <main className="flex-1 max-w-7xl w-full mx-auto p-6 md:p-12 relative">
           {children}
         </main>
+
+        <GroqAssistant />
+        <CartDrawer />
+        <Script src="https://checkout.razorpay.com/v1/checkout.js" strategy="lazyOnload" />
       </body>
     </html>
   );

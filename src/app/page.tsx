@@ -1,7 +1,9 @@
-import { PRODUCTS } from "@/lib/data";
-import { ProductCard } from "@/components/ui/ProductCard";
+import prisma from "@/lib/prisma";
+import ProductCard from "@/components/ui/ProductCard";
+import { Product } from "@prisma/client";
 
-export default function Home() {
+export default async function Home() {
+  const products = await prisma.product.findMany({ take: 8 });
   return (
     <div className="flex flex-col gap-16 pb-24">
       
@@ -44,11 +46,11 @@ export default function Home() {
         <div className="flex items-center gap-4 mb-8">
           <h2 className="font-mono-data text-xl uppercase tracking-widest font-bold">Component_Index</h2>
           <div className="flex-1 h-px bg-[#27272a]"></div>
-          <span className="font-mono-data text-xs text-[#71717a]">[ {PRODUCTS.length} ITEMS ]</span>
+          <span className="font-mono-data text-xs text-[#71717a]">[ {products.length} ITEMS ]</span>
         </div>
         
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-          {PRODUCTS.map((product) => (
+          {products.map((product: Product) => (
             <ProductCard key={product.id} product={product} />
           ))}
         </div>

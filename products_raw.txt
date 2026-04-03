@@ -1,0 +1,355 @@
+=== TABLES ===
+
+--- TABLE 0 ---
+Package 1: Electronics Development, Robotics, Internet of Things and Sensors|Package 1: Electronics Development, Robotics, Internet of Things and Sensors|Package 1: Electronics Development, Robotics, Internet of Things and Sensors|Package 1: Electronics Development, Robotics, Internet of Things and Sensors|Package 1: Electronics Development, Robotics, Internet of Things and Sensors
+Category|Name|Specification|Total Quantity|Type
+Electronics Development|Arduino Uno or equivalent|ATmega328P - 8 bit AVR family microcontroller, equivalent or better.|60|Consumable
+Electronics Development|Arduino Uno or equivalent|Operating Voltage: 5V|60|Consumable
+Electronics Development|Arduino Uno or equivalent|Digital I/O Pins: 14 (of which 6 provide PWM output)|60|Consumable
+Electronics Development|Arduino Uno or equivalent|PWM Digital I/O Pins : 6|60|Consumable
+Electronics Development|Arduino Uno or equivalent||60|Consumable
+Electronics Development|Arduino Uno or equivalent|Accessories : Case shell enclosure, compatible USB cable (length - 6 inch or more)|60|Consumable
+Electronics Development|Arduino Nano or equivalent|ATmega328P - 8 bit AVR family microcontroller, equivalent or better.|25|Consumable
+Electronics Development|Arduino Nano or equivalent|Operating Voltage: 5V|25|Consumable
+Electronics Development|Arduino Nano or equivalent|Digital I/O Pins : 14 (of which 6 provide PWM output)|25|Consumable
+Electronics Development|Arduino Nano or equivalent|Analog Input Pins : 8|25|Consumable
+Electronics Development|Arduino Nano or equivalent||25|Consumable
+Electronics Development|Arduino Nano or equivalent|Accessories : Compatible USB cable ( length -6 inch or more)|25|Consumable
+
+--- TABLE 1 ---
+Category|Name|Specification|Suggested Quantity|Type
+Electronics Development|Arduino Mega or equivalent|ATmega 2560P - 8 bit AVR family microcontroller, equivalent or better.|25|Consumable
+Electronics Development|Arduino Mega or equivalent|Operating Voltage: 5V|25|Consumable
+Electronics Development|Arduino Mega or equivalent|Digital I/O Pins : 54 (of which 6 provide PWM output)|25|Consumable
+Electronics Development|Arduino Mega or equivalent|Analog Input Pins: 16|25|Consumable
+Electronics Development|Arduino Mega or equivalent||25|Consumable
+Electronics Development|Arduino Mega or equivalent|Accessories: Case shell enclosure, Compatible USB cable ( length -6 inch or more)|25|Consumable
+Electronics Development|Raspberry Pi 4 & 5 Model B, 4GB RAM, Pi 5 8GB Ram for AI|RASPBERRY PI 3 MODEL B+, equivalent or better|After Durga Puja(maybe not)|Consumable
+Electronics Development|Raspberry Pi 4 & 5 Model B, 4GB RAM, Pi 5 8GB Ram for AI|Accessories - MicroSD card - 32 GB, USB 3.0 cable (1 meter), HDMI to VGA - 1 meter, HDMI to VGA adapter, Case shell enclosure|After Durga Puja(maybe not)|Consumable
+Electronics Development|Breadboards & Mini Breadboard|breadboard|50|Consumable
+Electronics Development|Breadboards & Mini Breadboard|mini breadboard|40|Consumable
+Electronics Development|Breadboards & Mini Breadboard|||Consumable
+Electronics Development|General Purpose solderable Board|5*7 and 9x15 and 12*18|15 each|Consumable
+Electronics Development|General Purpose solderable Board|7*9|30|Consumable
+Electronics Development|Berg Strips|Male Berg Strip 40 pin single row|40|Consumable
+Electronics Development|Berg Strips|Female Berg Strip 40 pin single row breakable pin|30|Consumable
+Electronics Development|16x2 LCD display|Dot matrix LCD display. 16 characters X 2 lines. I2C|48|Consumable
+Electronics Development|USB Cables|USB Cable Set (A to B, 12 inch or more)|35|Consumable
+Electronics Development|USB Cables|USB Cable Set (Mini, 12 inches or more)|12|Consumable
+Electronics Development|Battery  LI-ON& LI-PO|3.7V LI-ON 18650 (with 2 slots charger and battery holder 2s-3s) & 11.1V LI-PO 2200,3300,5200mAh rechargeable battery with 2 chargers. Equivalent or better|600(18650) 8(18650 C) 15(2200) 8(3300) 8(5200) 5(li po C)|Consumable (1 PACKET 3.7V) Charger two slots(3) 9 volt battery(non rech 60pc) battery holder 4slor 1.4v (40)
+
+--- TABLE 2 ---
+Category|Name|Specification|Suggested Quantity|Type
+Electronics Development|Resistor Kit|One kit contains - 30 carbon film resistors of 20 different resistance values each assorted, packaged together and labelled.|3*12=36|Consumable
+Electronics Development|Resistor Kit|Wattage: 0.125W to 1W|3*12=36|Consumable
+Electronics Development|Resistor Kit|Values: 0Ω, 1.5Ω, 4.7Ω, 10Ω, 47Ω, 100Ω, 220Ω, 330Ω, 470Ω, 680Ω, 1kΩ, 2.2kΩ, 3.3kΩ, 4.7kΩ, 10kΩ, 22kΩ, 47kΩ, 100kΩ, 330kΩ, 1MΩ|3*12=36|Consumable
+Electronics Development|Capacitor Kit|One kit contains - 20 electrolytic capacitors of 10 different capacitance values each.||Consumable
+Electronics Development|Capacitor Kit|Assorted kit packaged together and labelled.||Consumable
+Electronics Development|Capacitor Kit|Values: 10pF, 22pF, 100pF, 1nF, 10nF, 100nF, 1µF, 10µF, 100µF, 1000µF||Consumable
+Electronics Development|Linear Voltage Regulator|7805, 7812,7809||Consumable
+Electronics Development|Water Pump module|DC12V 3W Submersible Water Pump|5|Consumable
+Electronics Development|Piezoelectric Plate|Normal Copper based 4 cm Diameter approx.||Consumable
+Electronics Development|8*8 LED Matrix Module|Max7219 Dot LED Matrix Module. MCU Control LED Display Module|25|Consumable
+Electronics Development|Bluetooth module|HC 05 Bluetooth module|30|Consumable
+Electronics Development|Bluetooth module|Voltage Rating: 5 V|30|Consumable
+Electronics Development|7 Segment Led Display|LED 4-Digit Display Module|25|Consumable
+Electronics Development|7 Segment Led Display|Voltage Rating: 2.4V to 5.5V|25|Consumable
+Electronics Development|7 Segment Led Display|4-Pin interface:|25|Consumable
+Electronics Development|7 Segment Led Display|Vcc, Gnd, Data, Clock|25|Consumable
+Electronics Development|GSM|Sim900 GPRS Transfer Board Micro Sim Gsm Core TTL Port Module for Arduino||Consumable
+Electronics Development|GPS|GY-NEO6MV2 new GPS module||Consumable
+Electronics Development|Laser Wire||12|Consumable
+Electronics Development|Laser Diode Emitter|650 nm 5mW Mini Laser Dot Diode Module|12|Consumable
+
+--- TABLE 3 ---
+Category|Name|Specification|Suggested Quantity|Type
+Electronics Development|LDR Module|5mm/12mm, Photosensitive LDR Light Sensor Module|90|Consumable
+Electronics Development|Keypad|Universal 16 Key Switch Keypad|20|Consumable
+Electronics Development|JoyStick|2-axis joystick with push button function|20|Consumable
+Electronics Development|Active Buzzer|Small 5 volt|70|Consumable
+Electronics Development|Active Buzzer|Big 5 volt|60|Consumable
+Electronics Development|Motor driver Module|L298N|40|Consumable
+Electronics Development|Sound Playback Module|ISD1820 voice recording module or equivalent|20|Consumable
+Electronics Development|DC Plastic Gear motor with wheel|12V, 150RPM, Side Shaft BO (Battery operation) Motor|1 BOX|Consumable
+Electronics Development|Node MCU|ESP 32|40|Consumable
+Electronics Development|Node MCU|I2C, 1 wire, plug and play|40|Consumable
+Electronics Development|WeMos D1 R2|WeMos D1 R2 with WiFi ESP 8266||Consumable
+Electronics Development|WeMos D1 R2|Operating Voltage: 5V||Consumable
+Electronics Development|Vibrating Motor|Weight: 10 Grams||Consumable
+Electronics Development|Vibrating Motor|Operating Voltage: 1.5 to 3V||Consumable
+Electronics Development|Alligator Connectors|Multi-Colour Alligator Connectors - 12 inch||Consumable
+Electronics Development|Battery clips with DC Jack|9-volt battery clips with DC Jack|50|Consumable
+Electronics Development|Hook-up Wires|Red & Black set 100 Meters each||Consumable
+Electronics Development|Jumper Cable|Male-Male|2000|Consumable
+Electronics Development|Jumper Cable|Male-Female|2000|Consumable
+Electronics Development|Jumper Cable|Female-Female|1000|Consumable
+Electronics Development|RGB LEDs|Regular 5mm 3-5 volt Range|1000|Consumable
+Electronics Development|LEDs (Red)|Regular 5mm 3-5 volt Range|1000|Consumable
+Electronics Development|LEDs (Green)|Regular 5mm 3-5 volt Range|1000|Consumable
+Electronics Development|LEDs (Blue)|Regular 5mm 3-5 volt Range|1000|Consumable
+Electronics Development|LEDs (Yellow)|Regular 5mm 3-5 volt Range|1000|Consumable
+Electronics Development|LEDs (White)|Regular 5mm 3-5 volt Range|1000|Consumable
+Electronics Development|Traffic Light Module|Red Yellow Green|30|
+
+--- TABLE 4 ---
+Category|Name|Specification|Suggested Quantity|Type
+Electronics Development|Timer IC - LM 555|LM 555 Timer IC.||Consumable
+Electronics Development|Timer IC - LM 555|Voltage range - 4.5V to 16V||Consumable
+Electronics Development|Atmega16u2|8 bit microcontroller Individual IC (DIP).||Consumable
+Electronics Development|Atmega16u2|Voltage range: 2.7V to 5.5V.||Consumable
+Electronics Development|Atmega16u2|Operational Range: -40°C to +80°C||Consumable
+Electronics Development|Diodes and Transistors Kit|One Kit Contains - 25 Assorted Basic Diodes of 4 different types each.||Consumable
+Electronics Development|Diodes and Transistors Kit|Types: NPN Transistor - 2N3904, BC547 PNP Transistor 2N3906, BC557 Silicon Diode 1N4148, Power Diode - 1N4004/4001.||Consumable
+Electronics Development|Diodes and Transistors Kit|Equivalent or better.||Consumable
+Electronics Development|Diodes and Transistors Kit|Wattage: 1W, Current rating: 1A||Consumable
+Electronics Development|Diodes and Transistors Kit|Assorted kit packaged together and labelled.||Consumable
+Electronics Development|Button Switch Set|DPDT|45|Consumable
+Electronics Development|Button Switch Set||45|Consumable
+Electronics Development|Button Switch Set||45|Consumable
+Electronics Development|Capacitative touch Module|MPR 121 with I2C.||Consumable
+Electronics Development|Capacitative touch Module|Voltage Range:||Consumable
+Electronics Development|Capacitative touch Module|2.5V to 3.6V DC.||Consumable
+Electronics Development|Capacitative Touch Switch Module|Digital Capacitive touch switch module -TTP223B|20|Consumable
+Electronics Development|Capacitative Touch Switch Module|Voltage Range: 2V to 5V DC.|20|Consumable
+Internet of Things & Sensors|IR Sensors, Obstacle avoider sensor module|LM393|90|Consumable
+Internet of Things & Sensors|IR Sensors, Obstacle avoider sensor module|Detection distance:|90|Consumable
+Internet of Things & Sensors|IR Sensors, Obstacle avoider sensor module|2 - 30 cm|90|Consumable
+Internet of Things & Sensors|IR Sensors, Obstacle avoider sensor module|Detection angle: 30 - 40°|90|Consumable
+Internet of Things & Sensors|Triple Axis Magnetometer|3-Axis Magneto resistive Sensors||Consumable
+Internet of Things & Sensors|Triple Axis Magnetometer|I2C Digital Interface||Consumable
+Internet of Things & Sensors|Triple Axis Magnetometer|Integrated 12-bit ADC||Consumable
+Internet of Things & Sensors|Triple Axis Magnetometer|Range of -8 to +8 Gauss||Consumable
+Internet of Things & Sensors|Triple Axis Magnetometer|160 Hz Maximum o/p rate||Consumable
+
+--- TABLE 5 ---
+Category|Name|Specification|Suggested Quantity|Type
+Internet of Things & Sensors|Humidity Sensor(DHT11)|Operating range:|45|Consumable
+Internet of Things & Sensors|Humidity Sensor(DHT11)|20 – 95 % RH|45|Consumable
+Internet of Things & Sensors|Humidity Sensor(DHT11)|Temperature: 0 - 60 Celsius|45|Consumable
+Internet of Things & Sensors|Humidity Sensor(DHT11)|Power supply:|45|Consumable
+Internet of Things & Sensors|Humidity Sensor(DHT11)|1.5V AC (Max sine)|45|Consumable
+Internet of Things & Sensors|Humidity Sensor(DHT11)|Operating frequency:|45|Consumable
+Internet of Things & Sensors|Humidity Sensor(DHT11)|500Hz - 2kHz|45|Consumable
+Internet of Things & Sensors|MQ Series|MQ - 2 Smoke Detection||Consumable
+Internet of Things & Sensors|MQ Series|MQ-3 Alcohol - Ethanol Sensor|6|Consumable
+Internet of Things & Sensors|MQ Series|MQ-4 Methane Natural Gas Sensor|6|Consumable
+Internet of Things & Sensors|MQ Series|MQ-5 Methane Liquified Gas Sensor|6|Consumable
+Internet of Things & Sensors|MQ Series|MQ-6 Liquified Petroleum Gas Sensor|6|Consumable
+Internet of Things & Sensors|MQ Series|MQ-7 High Sensitivity CO Carbon Monoxide Sensor Detector|6|Consumable
+Internet of Things & Sensors|MQ Series|MQ-8 Hydrogen Gas Sensor|6|Consumable
+Internet of Things & Sensors|MQ Series|MQ-135 Air Quality Sensor|12|Consumable
+Internet of Things & Sensors|IR transmitter/|TSOP 1738|6|Consumable
+Internet of Things & Sensors|receiver|Switching rate: 38 KHz|6|Consumable
+Internet of Things & Sensors||Voltage Rating: 5V|6|Consumable
+Internet of Things & Sensors|Ultrasonic Sensor Module HC-SR-04 or compatible|Working Voltage - DC 5V|7charger0|Consumable
+Internet of Things & Sensors|Ultrasonic Sensor Module HC-SR-04 or compatible|Working current - 15 mA|7charger0|Consumable
+Internet of Things & Sensors|Ultrasonic Sensor Module HC-SR-04 or compatible|Working Frequency - 40 Hz|7charger0|Consumable
+Internet of Things & Sensors|Ultrasonic Sensor Module HC-SR-04 or compatible|Range - 1 cm to 4 m|7charger0|Consumable
+Internet of Things & Sensors|Ultrasonic Sensor Module HC-SR-04 or compatible|Effectual Angle - <15°|7charger0|Consumable
+Internet of Things & Sensors|Ultrasonic Sensor Module HC-SR-04 or compatible|Measuring Angle - 30°|7charger0|Consumable
+Internet of Things & Sensors|Ultrasonic Sensor Module HC-SR-04 or compatible|Resolution - 0.3 cm|7charger0|Consumable
+Internet of Things & Sensors|Triple Axis accelerometer-|3-axis sensing||Consumable
+Internet of Things & Sensors|Triple Axis accelerometer-|Small, low profile package||Consumable
+Internet of Things & Sensors|Triple Axis accelerometer-|4 mm × 4 mm × 1.45 mm LFCSP||Consumable
+Internet of Things & Sensors|Triple Axis accelerometer-|Low Power: 350 μA (typical)||Consumable
+Internet of Things & Sensors|Triple Axis accelerometer-|Single-supply operation: 1.8 V to 3.6 V||Consumable
+Internet of Things & Sensors|Triple Axis accelerometer-|Temperature stability||Consumable
+
+--- TABLE 6 ---
+Category|Name|Specification|Suggested Quantity|Type
+Internet of Things & Sensors|PIR Motion Detector Module|High digital pulse when motion detected|45|Consumable
+Internet of Things & Sensors|PIR Motion Detector Module|Low digital pulse when idle /no motion detected|45|Consumable
+Internet of Things & Sensors|PIR Motion Detector Module|Sensitivity range (up to 6 m)|45|Consumable
+Internet of Things & Sensors|PIR Motion Detector Module|Power supply: 5V – 12V|45|Consumable
+Internet of Things & Sensors|Pulse Rate Heart Sensor|Pulse Rate Sensor Finger Based (finger or earlobe) Working voltage 3-5V|15|Consumable
+Internet of Things & Sensors|Relay Module|5V 10A - 2 Channel Relay Module. Compatible with Arduino.|45|Consumable
+Internet of Things & Sensors|Relay Module|5V 10A - 1 Channel Relay Module. Compatible with Arduino.|45|Consumable
+Internet of Things & Sensors|Big Sound microphone module|Large Electret capsule sound module||Consumable
+Internet of Things & Sensors|Big Sound microphone module|Large Electret capsule sound module||Consumable
+Internet of Things & Sensors|Soil Moisture Sensor module|FC-28 with LM293 comparator|20|Consumable
+Internet of Things & Sensors|Soil Moisture Sensor module|Operating Voltage: 3.3V to 5V.|20|Consumable
+Internet of Things & Sensors|Touch Sensor|Capacitive Touch Sensor Module. TTP22X series. Voltage Range: 2.4V to 5.5V||Consumable
+Internet of Things & Sensors|Metal Touch Sensor Module|KY-036 or equivalent metal touch sensor module|15|Consumable
+Internet of Things & Sensors|Rain Drop Sensor|Rain Sensitive, Rain Drop Detection Sensor Module. Voltage Range: 3.3V to 5.5V.|20|Consumable
+Internet of Things & Sensors|Rain Drop Sensor|Size: 5mm X 40mm or equivalent.|20|Consumable
+Internet of Things & Sensors|Flex Sensor|Flex Sensor. Size - 2.2 Inches||Consumable
+Internet of Things & Sensors|Temperature Sensor|LM35 Full range temperature sensor. Voltage Range: 4V to 30V. Error: ±0.5°C||Consumable
+Internet of Things & Sensors|Temperature and humidity sensor module|DHT 11||Consumable
+Internet of Things & Sensors|Temperature and humidity sensor module|Voltage Range: 3V to 5V||Consumable
+
+--- TABLE 7 ---
+Category|Name|Specification|Suggested Quantity|Type
+Internet of Things & Sensors|Force Pressure Sensor|Force sensitive resistor with a square, 1.75x1.5" sensing area||Consumable
+Internet of Things & Sensors|Colour Recognition Sensor|TSOP1738 Colour Recognition Sensor|6|Consumable
+Internet of Things & Sensors|Water Flow Sensor|Arduino Compatible Water flow sensor. 5V DC Input.|3|Consumable
+Internet of Things & Sensors|Sound Sensor|Sound Sensor Module, Microphones module|20|Consumable
+Internet of Things & Sensors|IR Sensors Array module for Line Following|8 IR Sensors Array module for Line Following||Consumable
+Internet of Things & Sensors|IR Sensors Array module for Line Following|Operating Voltage: 5V||Consumable
+Internet of Things & Sensors|Power Bank|10000 mAh 5-volt Power Bank||Consumable
+Internet of Things & Sensors|RFID Reader – Tags|Current :13-26mA / DC 3.3V|20|Consumable
+Internet of Things & Sensors|RFID Reader – Tags|Idle Current :10-13mA|20|Consumable
+Internet of Things & Sensors|RFID Reader – Tags|Sleep Current<80uA|20|Consumable
+Internet of Things & Sensors|RFID Reader – Tags|Peak Current<30mA|20|Consumable
+Internet of Things & Sensors|RFID Reader – Tags|Operating Frequency: 13.56MHz<30mA|20|Consumable
+Internet of Things & Sensors|RFID Reader – Tags|Read range between 20 cm to 1 m|20|Consumable
+Internet of Things & Sensors|RF Modules Tx & Rx 315 MHz ASK|Frequency Range: 433.92/315 MHz||Consumable
+Internet of Things & Sensors|RF Modules Tx & Rx 315 MHz ASK|Supply Voltage: 3 – 6 V||Consumable
+Internet of Things & Sensors|RF Modules Tx & Rx 315 MHz ASK|Output: 4 – 16 Dbm||Consumable
+Internet of Things & Sensors|RF Modules Tx & Rx 315 MHz ASK|Low power consumption||Consumable
+Internet of Things & Sensors|RF Modules Tx & Rx 315 MHz ASK|Easy application||Consumable
+Robotics|Stepper motor with Driver board|28BYJ-48 ULN2003 5V Stepper Motor + ULN2003 Driver Board|30|Consumable
+Robotics|DC motor|12V JHONSON DC Gear 100,150,200,300,500 RPM||Consumable
+Robotics|Johnson Motor||1 Box|
+
+--- TABLE 8 ---
+Category|Name|Specification|Suggested Quantity|Type
+Robotics|Servo motors|180MG995|30|Consumable
+Robotics|Servo motors|360MG995R|20|Consumable
+Robotics|Servo motors|MG90S|30|Consumable
+Robotics|Servo motors|Small Servo Plastic Gear SG90|90|Consumable
+Robotics|150 RPM BO Motor|150 RPM BO Motor||Consumable
+Robotics|L298N Motor Driver|L298P Motor Driver Shield or relative Driver Shield||Consumable
+Robotics|Servo Motor Tester|CCPM 3 channel Servo Tester|15|Consumable
+DIY Kit|Robotics DIY Kit|Robotics DIY kit with programmable intelligent brain/brick.||Equipment
+DIY Kit|Mechanical (Modular) Construction kit|Metal/plastic mechanical construction kit compatible with electronic equipment.||Equipment
+STEM Learning/App lication Kit|Drone Kit|Educational Purpose||Equipment
+STEM Learning/App lication Kit|Aerospace Kit|Educational Purpose||Equipment
+STEM Learning/App lication Kit|Automobile Kit|Educational Purpose||Equipment
+STEM Learning/App lication Kit|Bio-Medical Kit|Educational Purpose||Equipment
+STEM Learning/App lication Kit|Agri-Tech Kit|Educational Purpose||Equipment
+STEM Learning/App lication Kit|Water/ Sanitation Kit|Educational Purpose||Equipment
+STEM Learning/App lication Kit|Bio Tech Kit|Educational Purpose||Equipment
+STEM Learning/App lication Kit|Other Potential STEM Application Kit|Educational Purpose||Equipment
+Power Regulators|Buck and Boost Converters|LM2596 XL6009|15+15|
+
+--- TABLE 9 ---
+Package 2: Rapid Prototyping Tools|Package 2: Rapid Prototyping Tools|Package 2: Rapid Prototyping Tools|Package 2: Rapid Prototyping Tools|Package 2: Rapid Prototyping Tools
+Category|Name|Description|Suggested Quantity|Type
+Rapid Prototyping Tools|3D Printer Kit and tools (Bambu Lab A1 Combo)|Printer Type: FDM (Fused Deposition Modelling), Minimum Dimensions: 160mm *160mm *160mm Build Size or 4 litre Build Volume., Nozzle: 0.3mm to 0.4mm nozzle diameter, slicing software should be free or Open source, LCD Screen UI that display print metrics, Good Heated Print bed. Material Compatibility - PLA, ABS, and derivatives of PLA, Ninjaflex Quality Anti-bacterial/fungal Cover. Repair Kit - with spare springs, screws, keys, tweezers, etc.|3|Equipment
+Rapid Prototyping Tools|Dedicated UPS/Power back up|Dedicated UPS/Power Back up with 2-hour battery backup.|5|Equipment
+Rapid Prototyping Tools|Filament for 3D printer|Compatible 1000 Grams Filament in 6 different colours|15|Consumable
+Rapid Prototyping Tools|Filament Storage Box|Compatible Filament storage box|15|Consumable
+|Ziptie Double Sided Tape Foam Cutter|Ziptie 300 6 Roll Double sided tape Normal Tape 1 Roll Scissors 2 Hot Glue stick 1 packet||
+|Hacksaw 6 Small|||
+Rapid Prototyping Tools|Set of Arts & Crafts Accessories – e.g.- stationary items and basic prototyping material|Cardboard|50|Consumable
+Rapid Prototyping Tools|Set of Arts & Crafts Accessories – e.g.- stationary items and basic prototyping material|Foam core boards|50|Consumable
+Rapid Prototyping Tools|Set of Arts & Crafts Accessories – e.g.- stationary items and basic prototyping material|20m spool of thick strings various colour|50|Consumable
+Rapid Prototyping Tools|Set of Arts & Crafts Accessories – e.g.- stationary items and basic prototyping material|Rubber band|1000|Consumable
+Rapid Prototyping Tools|Set of Arts & Crafts Accessories – e.g.- stationary items and basic prototyping material|Popsicle sticks|1000|Consumable
+Rapid Prototyping Tools|Set of Arts & Crafts Accessories – e.g.- stationary items and basic prototyping material|Wood glue – 500 ml|15|Consumable
+
+--- TABLE 10 ---
+Package 3: Mechanical, Electrical and Measurement tools|Package 3: Mechanical, Electrical and Measurement tools|Package 3: Mechanical, Electrical and Measurement tools|Package 3: Mechanical, Electrical and Measurement tools|Package 3: Mechanical, Electrical and Measurement tools
+Category|Name|Description|Suggested Quantity|Type
+Mechanical Tools|Hacksaw Frame|Size: 12 inches|6|Equipment
+Mechanical Tools|Hacksaw blades|Size: 12 inches|10|Consumable
+Mechanical Tools|Mini Hacksaw Frame|Size: 6 inches|10|Equipment
+Mechanical Tools|Mini Hacksaw blades|Size: 6 inches|60|Consumable
+Mechanical Tools|Pliers: 4.5-inch size|External Straight|6|Equipment
+Mechanical Tools|Pliers: 4.5-inch size|Nose Circlip Plier|1|Equipment
+Mechanical Tools|Pliers: 4.5-inch size|Long Nose Plier|3|Equipment
+Mechanical Tools|Pliers: 4.5-inch size|Combination Mini Plier|1|Equipment
+Mechanical Tools|Pliers: 4.5-inch size|Wire stripping pliers|60|Equipment
+Mechanical Tools|Pliers: 4.5-inch size|Bent nose plier|3wire|Equipment
+Mechanical Tools|Pliers: 4.5-inch size|Needle nose pliers|15|Equipment
+Mechanical Tools|Tweezer Set|6 Pc Non-Magnetic Tweezer Set Size - 6 inches|6|Equipment
+Mechanical Tools|Ball Pein Hammer|Ball Pein Hammer Weight - 0.75kg|10|Equipment
+Mechanical Tools|Steel Shaft Claw Hammer|Claw Hammer Steel Shaft Weight - 0.75kg|2|Equipment
+Mechanical Tools|C-Clamp|Metal Clamp: 3-inch size|2|Equipment
+Mechanical Tools|Allen Key Set|10 Piece Ring Imperial Allen Hex key|3|Equipment
+Mechanical Tools|Drill Machine Set|Drill Machine with accessories Hammer/Screw and clockwise/anticlockwise modes. Power: 500W Chuck capacity - 1 to 10 mm Drill Bits - Masonry, Metal, Wood|1(10MM ELECTRIC DRILL)|Equipment
+Mechanical Tools|Drilling Workstation|Drill Press, Drill Holder and Rotary Tool, Compatible with Drilling machine provided|3|Equipment
+Mechanical Tools|Spanner Set|8-piece combination Spanner Set Range - 4 mm to 30 mm|1`|Equipment
+
+--- TABLE 11 ---
+Category|Name|Description|Suggested Quantity|Type
+Mechanical Tools|Vice Normal|Table top vice|5|Equipment
+Mechanical Tools|Precision Screw Driver Set|6 Piece Precision Screw Driver Set Types: PH0, PH1, Flat head - 1.4mm, 2mm, 2.4mm, 3mm|15|Equipment
+Mechanical Tools|Wrench|Adjustable Universal Wrench|3|Equipment
+Mechanical Tools|Wire Strippers|Wire Stripper Cutter Plier With Spring -26x6x20 cm (LxWxH)|12s|Equipment
+Mechanical Tools|Screwdriver|40 pc Multi-purpose screwdriver set|30|Equipment
+Mechanical Tools|Cordless Rotary Multitool Set|Cordless Rotary multitool with all cutting, grinding, polishing, engraving and drill bits. Speed: Adjustable up to 30000 RPM Battery Type: Li-ion Voltage/current range : 8- 10V, 0-2 A|1|Equipment
+Mechanical Tools|Air Blower|500 W or more. Variable speed blower||Equipment
+Mechanical Tools|Drill Bit Set|High Quality 13 Pcs HSS Drill Bits Set for Wood, Iron, Aluminium, Plastic etc.|5|Equipment
+Mechanical Tools|Drill Stand||1|
+Mechanical Tools|File set|6 pc file set Working length - 6 inch|8|Equipment
+|Mini File set|6 pc mini file set Working length - 3 inch|8|Equipment
+Mechanical Tools|Flexible Cutting Mat|A3 Size with Marked Pattern and Grids (18" X 12")|15|Equipment
+Mechanical Tools|Plastic Storage Drawer/Organiser|Number of Drawers: 60 or equivalent Drawer size (l*w*d) (inch) : 2*2*5|8|Equipment
+Mechanical Tools|Pegboard|Peg board System to mount tools on wall with attachments. Size: 3ft*2ft|15|Equipment
+
+--- TABLE 12 ---
+Category|Name|Description|Suggested Quantity|Type
+Electric Tools|Hot glue gun|Works with standard 0.5- inch glue sticks. Temperature - 230 to 280 degree Celsius.|6m|Equipment
+Electric Tools|Digital Oscilloscope|Minimum Bandwidth: 50 Mhz. Minimum number of channels: 2 channels. Sample Rate: 1Gsa/s With inbuilt waveform function generator.|3|Equipment
+Electric Tools|Soldering Kit|Variable Wattage of Soldering Iron: 15-30 watts/230 volts|50|Equipment
+Electric Tools|Soldering Kit|Soldering Iron Temperature Range: 280°C to 450°C|50|Equipment
+Electric Tools|Soldering Kit|De-Soldering Pump, Soldering Flux (Paste) 100 grams, DE-soldering Copper Braid (Solder Wick) - 1.5m*2mm|50|Equipment
+Electric Tools|Soldering Kit|Compatible Soldering Tip - Bevel, Chisel, Conical - 5 each per kit.|50|Equipment
+Electric Tools|Soldering Kit|Soldering Wire: 20/22 AWG soldering Wire with rosin core flux (100 Grams)|50|Equipment
+Electric Tools|Soldering station||1|
+Electric Tools|Magnifier with aux clip||2|
+Electric Tools|Adapters|DC power Adapter with 5V, 2A|60|Consumable
+Electric Tools|Adapters|DC power Adapter with 12V, 2A|60|Consumable
+Electric Tools|Electric Screw Driver Set|Multipurpose Electric screwdriver set. Accessories - Compatible bits Mode - Wireless Battery - Li-ion 3.6V or equivalent with charging dock|6plier|Equipment
+Electric Tools|Dual Temperature Heat Gun|1800 W Dual Temperature Heat Gun|1|Equipment
+
+--- TABLE 13 ---
+Category|Name|Description|Suggested Quantity|Type
+Electric Tools|Soldering Helping hand|Specifications: Adjustable crocodile holding clamps/clip. Soldering iron holder. LED light. Magnifying lens.|30|Equipment
+S||||
+Measurement Tools|Return measuring tape|Return measuring tape 5Mx19mm|15|Equipment
+Measurement Tools|Stainless Steel Rule|Stainless Steel 12” / 150 mm Rule|60|Equipment
+Measurement Tools|Digital Vernier Calliper|150 mm / 6” Digital Vernier Calliper|8|Equipment
+Measurement Tools|Spirit Level|12” Spirit Level|8|Equipment
+Measurement Tools|Digital Pen electric Tester|Voltage tester|15|Equipment
+Measurement Tools|Digital Multi Meter|Digital Multi Meter Voltage Current Resistance-7 functions + 19 ranges to cover DC voltage 200mV to 1kV,|60|Equipment
+Measurement Tools|Digital Multi Meter|AC voltage 200 V - 750 V,|60|Equipment
+Measurement Tools|Digital Multi Meter|DC current 200 µA - 10 A|60|Equipment
+Measurement Tools|Digital Multi Meter|Resistance 200 -2 M Ohm and Transistor & diode test.|60|Equipment
+Biology Kit|DIY Paper Microscope|DIY Paper microscope. Magnification range - 100x to 2000x|15|Consumable
+Astronomy Equipment|Telescope|All glass optical components|3|Equipment
+Astronomy Equipment|Telescope|Altazimuth mount suitable for terrestrial and astronomical use|3|Equipment
+Astronomy Equipment|Telescope|minimum 700 mm focal length|3|Equipment
+Textile Equipment|Sewing Kit|Semi-Automatic Sewing machine|3|Equipment
+Textile Equipment|Sewing Kit|Straight stitch|3|Equipment
+Textile Equipment|Sewing Kit|Consumables - 2 set of assorted needles and 10- colour spool set.|3|Equipment
+
+--- TABLE 14 ---
+Package 4: Power Supply & Accessories and Safety Equipment|Package 4: Power Supply & Accessories and Safety Equipment|Package 4: Power Supply & Accessories and Safety Equipment|Package 4: Power Supply & Accessories and Safety Equipment|Package 4: Power Supply & Accessories and Safety Equipment
+Category|Name|Description|Suggested Quantity|Type
+Power Supply & accessories|Glue Sticks|11 mm x 200mm Hot Melt Glue Stick|1000|Consumable
+Power Supply & accessories|Nuts and Bolts and screw|Specs - M4X12MM M4X20MM M5X16MM M5X25MM M6X20MM|400|Consumable
+Power Supply & accessories|Cable Tie|Small Cable Tie Pack - Pack of 100|25|Consumable
+Power Supply & accessories|Cable Tie|Medium Cable Tie Pack - Pack of 100|25|Consumable
+Power Supply & accessories|Cable Tie|Big Cable Tie Pack - Pack of 100|25|Consumable
+Power Supply & accessories|Sand Paper|Grit Values - 80, 100, 120, 200, 300. 5 Nos of each|100|Consumable
+Power Supply & accessories|Power Strip Adaptors|Standard Quality Extension with 5Amp safety fuse. 5 or more sockets in each extension. 5-meter length of each extension.|50|Consumable
+Power Supply & accessories|Bulb Holders|Regular Hanging Bulb holder|50|Consumable
+Power Supply & accessories|Electric Wires|Twisted Red black pair|200 meters|Consumable
+Power Supply & accessories|USB TO DC jack cable|USB to DC jack cable for Battery bank|60|Consumable
+Safety equipment|First-Aid Kit|Standard Medical First Aid kit in portable container.|13|Consumable
+Safety equipment|Fire extinguisher (handy units)|Powder Type Fire Extinguisher 2KG|8|Consumable
+Safety equipment|Safety goggles (with/ without LED torch)|Polycarbonate Safety goggles Clear lens with no tint|150|Consumable
+Safety equipment|Safety Gloves Pairs|Latex Coating Gloves (Medium Size)|100|Consumable
+Safety equipment|Safety Mask|Filtering efficiency ranging 80 percent when tested against 0.3-micron sodium chloride particle|60|Consumable
+
+--- TABLE 15 ---
+Package 5: Additional Components for Machine Learning Activities|Package 5: Additional Components for Machine Learning Activities|Package 5: Additional Components for Machine Learning Activities|Package 5: Additional Components for Machine Learning Activities|Package 5: Additional Components for Machine Learning Activities
+Category|Name|Description|Suggested Quantity|Type
+Machine Learning Projects|ESP32 CAM|ESP32 development board integrating a 2MP camera|3|Consumable
+Machine Learning Projects|Pi CAM|A compact, high-definition camera module that connects directly to a Raspberry Pi via the CSI port.|3|Consumable
+Drone Projects|Drone Camera|High Definition 1200TVL CMOS Camera with 2.1mm Lens FPV Camera for RC Drone Multi-Copter|1|Consumable
+Machine Learning Projects|OLED Display|0.96 inch & 1.3 inch|2+1|Consumable
+AI and ML Projects|Screen|5 inch screen Raspberry pi compatible & 7 inch screen RPI compatible|3+2|Consumable
+RC Control|Fly Sky Remote|FLy sky Remote Transmitter and receiver combo|6|Consumable
+RC Control|Chassis|Plastic Chassis (40) Metal Chassis (6)||Consumable
+RC Control|Wheels|Wheel type  Hard Plastic Wheel Slim  Hard Plastic Wheel Broad|12(Broad) 1 packet slim soft plastic regular 80 pcs|Consumable
+Battery|Li-Po Battery|WLY52535 3.7V 450mAh 1S LiPo Battery – Micro Rechargeable Battery Pack for Wearables / Micro Drone / IoT|6|Consumable
+Machine Learning Projects|SD Card|Class 10 Sandisk SD Card for running raspberry pi|50|Consumable
+Machine Learning Projects|SD Card Reader||8|Consumable
+Machine Learning Projects|Heat Sink + Cooling Fan|Heat Sink + Cooling Fan for Raspberry Pi 4 and 5|10+15|Consumable
+Machine Learning Projects|Lidar Sensor|SLAMTEC RPLIDAR A1M8 360° Laser Range Finder 6m|2|Consumable
+
+=== TEXT ===
+Equipment List
