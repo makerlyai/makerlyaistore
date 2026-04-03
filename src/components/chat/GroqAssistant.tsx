@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { useChat } from "ai/react";
+import { useChat } from "@ai-sdk/react";
 import { useCartStore } from "@/store/cart-store";
 import { Mic, MicOff } from "lucide-react";
 
